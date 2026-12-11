@@ -5,16 +5,9 @@
 
 ### BibTeX
 
-	@ARTICLE{9339889,
-		author={Liu, Jianfei and Shen, Christine and Aguilera, Nancy and Cukras, Catherine and Hufnagel, Robert B. and Zein, Wadih M. and Liu, Tao and Tam, Johnny},
-		journal={IEEE Transactions on Medical Imaging},
-		title={Active Cell Appearance Model Induced Generative Adversarial Networks for Annotation-Efficient Cell Segmentation and Identification on Adaptive Optics Retinal Images},
-		year={2021},
-		volume={40},
-		number={10},
-		pages={2820-2831},
-		doi={10.1109/TMI.2021.3055483}
-	}
+	Vineeta Das, Tao Liu, Andrei Volkov, Jianfei Liu, Joanne Li, Nancy Aguilera and Johnny Tam, "Open-Source Software Suite for Cell Detection and Segmentation in Adaptive Optics Retinal Imaging." Translational Vision Science & Technology 15.8 (2026): 22-22.
+	
+	Jianfei Liu, Christine Chen, Nancy Aguilera, Catherine Cukras, Robert B. Hufnagel, Wadih M. Zein, Tao Liu, and Johnny Tam, "Active cell appearance model induced generative adversarial networks for annotation-efficient cell segmentation and identification on adaptive optics retinal images." IEEE Transactions on Medical Imaging 40.10 (2021): 2820-2831.
 
 ---------------
 
