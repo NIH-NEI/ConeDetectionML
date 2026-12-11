@@ -2,7 +2,7 @@ Cone Detection (ML)
 
 DEFINITIONS
 
-- AUTHOR(S): Jianfei Liu (NEI/NIH), Andrei Volkov (NEI/NIH Contractor), and Johnny Tam (NEI/NIH), with research support from the Intramural Research Program of the National Institutes of Health.
+- AUTHOR(S): Jianfei Liu (NEI/NIH), Vineeta Das (NEI/NIH), Andrei Volkov (NEI/NIH Contractor), and Johnny Tam (NEI/NIH), with research support from the Intramural Research Program of the National Institutes of Health.
 - PROVIDER: the National Eye Institute (NEI), a participating institute of the National Institutes of Health (NIH), and an agency of the United States Government.
 - SOFTWARE: the human readable source code form, the machine readable, binary, object code form, and the related documentation for the modules of the Cone Detection (ML) software package, which is a software package for identifying cone cells in non-confocal adaptive optics images such as split images, using pre-trained A-GAN machine learning model and manual editing.
 - RECIPIENT: the party that downloads the software.

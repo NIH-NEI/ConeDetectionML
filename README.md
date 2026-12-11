@@ -1,13 +1,11 @@
 # Cone Detection ML (Machine Learning Edition)
 #### A software package for identifying cone photoreceptors in non-confocal adaptive optics images such as split detection, using pre-trained A-GAN machine learning model and manual editing. 
 
-*If any portion of this code is used, please cite the following paper in your publication:*
+*If any portion of this code is used, please cite the following papers in your publication:*
 
-### BibTeX
+Vineeta Das, Tao Liu, Andrei Volkov, Jianfei Liu, Joanne Li, Nancy Aguilera and Johnny Tam, "Open-Source Software Suite for Cell Detection and Segmentation in Adaptive Optics Retinal Imaging." Translational Vision Science & Technology 15.8 (2026): 22-22.
 
-	Vineeta Das, Tao Liu, Andrei Volkov, Jianfei Liu, Joanne Li, Nancy Aguilera and Johnny Tam, "Open-Source Software Suite for Cell Detection and Segmentation in Adaptive Optics Retinal Imaging." Translational Vision Science & Technology 15.8 (2026): 22-22.
-	
-	Jianfei Liu, Christine Chen, Nancy Aguilera, Catherine Cukras, Robert B. Hufnagel, Wadih M. Zein, Tao Liu, and Johnny Tam, "Active cell appearance model induced generative adversarial networks for annotation-efficient cell segmentation and identification on adaptive optics retinal images." IEEE Transactions on Medical Imaging 40.10 (2021): 2820-2831.
+Jianfei Liu, Christine Chen, Nancy Aguilera, Catherine Cukras, Robert B. Hufnagel, Wadih M. Zein, Tao Liu, and Johnny Tam, "Active cell appearance model induced generative adversarial networks for annotation-efficient cell segmentation and identification on adaptive optics retinal images." IEEE Transactions on Medical Imaging 40.10 (2021): 2820-2831.
 
 ---------------
 
